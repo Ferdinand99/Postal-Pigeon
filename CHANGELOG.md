@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/Ferdinand99/Postal-Pigeon/compare/v0.2.0...v0.2.1) (2026-12-14)
+
+
+### Bug Fixes
+
+* **deps:** update url and serde_json for RustSec advisories ([b09dd12](https://github.com/Ferdinand99/Postal-Pigeon/commit/b09dd1216ec4ca3ad035918125f9a93d9a1391ec))
+
 ## [0.2.0](https://github.com/Ferdinand99/Postal-Pigeon/compare/v0.1.2...v0.2.0) (2026-10-30)
 
 
